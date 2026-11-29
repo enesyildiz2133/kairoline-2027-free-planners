@@ -19,13 +19,14 @@ Test our ultra-fast vector 2027 hyperlinked PDF planners for **free** on your E-
 
 ## Full 42-Page 2027 Editions (885 Clickable Links · 12 Dated Months + Budgets + Habits)
 
-If you love the responsiveness and contrast of the free samplers, the full 42-page 2027 editions are currently **23% OFF** (plus an extra **15% OFF** any 2+ items with code **`BUNDLE15`**):
+If you love the responsiveness and contrast of the free samplers, the full 42-page 2027 editions are currently **50% OFF** (plus an extra **15% OFF** any 2+ items with code **`BUNDLE15`**):
 
-- **Supernote & reMarkable 2 2027 E-Ink Planner (Portrait + Landscape PDFs Included, $9.90):** https://www.etsy.com/listing/4626287314?coupon=BUNDLE15
+- **Supernote & reMarkable 2 2027 E-Ink Planner (Portrait + Landscape PDFs Included, $6.90):** https://www.etsy.com/listing/4626287314?coupon=BUNDLE15
 - **2027 All-in-One iPad / GoodNotes Planner (Ivory Edition + A4 Bonus):** https://www.etsy.com/listing/4625760865?coupon=BUNDLE15
-- **2027 Dark Mode Obsidian iPad / GoodNotes Planner ($9.90):** https://www.etsy.com/listing/4625789609?coupon=BUNDLE15
-- **Agenda Digital 2027 GoodNotes 100% en Español ($9.90):** https://www.etsy.com/listing/4626287796?coupon=BUNDLE15
-- **2027 Minimalist Printable Calendar Pack ($4.90):** https://www.etsy.com/listing/4625789503?coupon=BUNDLE15
+- **2027 Dark Mode Obsidian iPad / GoodNotes Planner ($6.90):** https://www.etsy.com/listing/4625789609?coupon=BUNDLE15
+- **Agenda Digital 2027 GoodNotes 100% en Español ($6.90):** https://www.etsy.com/listing/4626287796?coupon=BUNDLE15
+- **2027 Minimalist Printable Calendar Pack ($4.75):** https://www.etsy.com/listing/4625789503?coupon=BUNDLE15
 - **Full KairoLine Studio Shop:** https://kairolinestudio.etsy.com?coupon=BUNDLE15
 
 Feedback and layout requests for E-Ink devices are always welcome via GitHub Issues!
+
