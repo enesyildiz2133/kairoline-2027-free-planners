@@ -32,3 +32,8 @@ Curated free 2027 hyperlinked & printable PDF templates by **[KairoLineStudio on
 - [12 Printable Luxury Surprise Gift Vouchers — $2.85](https://www.etsy.com/listing/4625801219?coupon=BUNDLE15)
 - [10 New Year's Eve 2027 Printable Party Games — $2.85](https://www.etsy.com/listing/4626507043?coupon=BUNDLE15)
 - [Full KairoLineStudio Etsy Storefront](https://kairolinestudio.etsy.com?coupon=BUNDLE15)
+
+### 4. Free 2027 Kindle Scribe & Onyx Boox E-Ink Sampler PDF (5 Pages)
+- **Direct Free Download:** [KairoLineStudio-FREE-2027-Kindle-Scribe-Boox-Sample.pdf](https://github.com/enesyildiz2133/kairoline-2027-free-planners/releases/download/v2027.1/KairoLineStudio-FREE-2027-Kindle-Scribe-Boox-Sample.pdf)
+- **Full 42-Page 2027 Kindle Scribe Planner (70% OFF — .14):** https://www.etsy.com/listing/4637018923?coupon=BUNDLE15
+- **Full 42-Page 2027 Onyx Boox Note Air 4C / Go 10.3 Planner (70% OFF — .14):** https://www.etsy.com/listing/4637019859?coupon=BUNDLE15
