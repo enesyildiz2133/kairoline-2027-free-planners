@@ -23,6 +23,7 @@ Curated **free 2027 hyperlinked & printable PDF templates** by **[KairoLineStudi
 ### 3. Free 2027 GoodNotes iPad & Dark Mode Planner Sampler
 - Clickable monthly & daily time-blocking templates for **GoodNotes 5/6, Notability & Samsung Notes**
 - **[Download FREE GoodNotes 2027 PDF](https://github.com/enesyildiz2133/kairoline-2027-free-planners/releases/download/v2027.1/KairoLineStudio-FREE-2027-GoodNotes-Supernote-Sample.pdf)**
+- **[Download FREE 2027 Dark Mode Obsidian PDF (Zero-Glare iPad)](https://github.com/enesyildiz2133/kairoline-2027-free-planners/releases/download/v2027.1/KairoLineStudio-FREE-2027-Dark-Mode-GoodNotes-Sample.pdf)**
 - Full 2027 Dark Mode Obsidian Planner ($4.14): [Shop on Etsy](https://www.etsy.com/listing/4625789609?coupon=BUNDLE15)
 - Full 2027 Warm Ivory Planner ($4.14): [Shop on Etsy](https://www.etsy.com/listing/4625760865?coupon=BUNDLE15)
 
